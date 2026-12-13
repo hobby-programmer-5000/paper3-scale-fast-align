@@ -1,6 +1,10 @@
 # Paper 3: Scaling Laws of Ultra-Fast Alignment, NF4 Snap-Back Erasure, and the Overthinking Paradox in 7B–56.8B Local Open-Weight Security Patching
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25160201.svg)](https://doi.org/10.5281/zenodo.25160201) [![Concept DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25160200.svg)](https://doi.org/10.5281/zenodo.25160200)
+
 Standalone large-scale local-model follow-up to **Paper 2** ([`paper2-qdrpo-realcve25`](https://github.com/hobby-programmer-5000/paper2-qdrpo-realcve25), Zenodo DOI [`10.5281/zenodo.25003081`](https://doi.org/10.5281/zenodo.25003081)) and **Paper 1** (Zenodo DOI [`10.5281/zenodo.24920975`](https://doi.org/10.5281/zenodo.24920975)).
+
+**Zenodo Archival Release (`v1.0.0`):** Version DOI [`10.5281/zenodo.25160201`](https://doi.org/10.5281/zenodo.25160201) · Concept DOI (all versions) [`10.5281/zenodo.25160200`](https://doi.org/10.5281/zenodo.25160200)  
 
 **Authors:** `hobby-programmer-5000` (Independent Researcher, First & Corresponding Author) & `Antigravity` (Google DeepMind AI Assistant, Transparent Human–AI Co-Author per CRediT)  
 **Total Verified RunPod GPU Spend:** **\$12.24 USD** (strictly within \$15.15 prepaid budget via Zero-Idle Burst + dual hard-cap auto-termination)
@@ -35,4 +39,19 @@ python src/analysis/generate_p3_figures.py
 
 # 3. Render & PII-audit camera-ready English + Korean PDFs
 python paper/render_pdf.py
+```
+
+## Citation
+
+```bibtex
+@misc{hobbyprogrammer5000_2026_paper3,
+  author       = {hobby-programmer-5000 and Antigravity},
+  title        = {Scaling Laws of Ultra-Fast Alignment, NF4 Snap-Back Erasure, and the Overthinking Paradox in 7B--56.8B Local Open-Weight Security Patching},
+  year         = {2026},
+  month        = dec,
+  publisher    = {Zenodo},
+  version      = {v1.0.0},
+  doi          = {10.5281/zenodo.25160201},
+  url          = {https://doi.org/10.5281/zenodo.25160201}
+}
 ```

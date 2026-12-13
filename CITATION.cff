@@ -8,6 +8,14 @@ authors:
   - name: "Antigravity"
     affiliation: "Google DeepMind AI Assistant (Transparent Human-AI Co-Author)"
 version: "1.0.0"
+doi: "10.5281/zenodo.25160201"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25160201"
+    description: "Zenodo archival release v1.0.0"
+  - type: doi
+    value: "10.5281/zenodo.25160200"
+    description: "Zenodo Concept DOI representing all versions"
 date-released: "2026-12-13"
 url: "https://github.com/hobby-programmer-5000/paper3-scale-fast-align"
 license: "MIT"
