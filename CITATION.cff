@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+title: "Scaling Laws of Ultra-Fast Alignment, NF4 Snap-Back Erasure, and the Overthinking Paradox in 7B–56.8B Local Open-Weight Security Patching"
+message: "If you use this benchmark, Zero-Idle Burst pipeline, NF4 Snap-Back scaling audit, or fast-alignment results in your research, please cite this work."
+type: software
+authors:
+  - alias: "hobby-programmer-5000"
+    affiliation: "Independent Researcher"
+  - name: "Antigravity"
+    affiliation: "Google DeepMind AI Assistant (Transparent Human-AI Co-Author)"
+version: "1.0.0"
+date-released: "2026-12-13"
+url: "https://github.com/hobby-programmer-5000/paper3-scale-fast-align"
+license: "MIT"
+keywords:
+  - Local LLMs
+  - Open-Weight Security Patching
+  - Qwen4-35B-A3B
+  - Overthinking Paradox
+  - NF4 Snap-Back Erasure
+  - ORPO
+  - LoRA+
+  - PiSSA
+  - Proxy-Tuning
+  - RealCVE-25
+references:
+  - type: software
+    title: "Zero-Merge Multi-Stage QLoRA (Q-DRPO) and the Synthetic-to-Real Cliff in Consumer-GPU Security Patching (v1.0.0)"
+    doi: "10.5281/zenodo.25003081"
+    year: 2026
+  - type: software
+    title: "Defensive Threat Detection & Security Code Review via Multi-Stack RLVR, Token-Normalized KL-Anchored RPO, and Execution-Guided Repair on a Single 8 GB Consumer GPU (v4.0.1)"
+    doi: "10.5281/zenodo.24920975"
+    year: 2026

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+data/realcve_snapshots/
+data/egr_prompts/
+models/
+results/raw/
+results/scored/
+*.log
+.env

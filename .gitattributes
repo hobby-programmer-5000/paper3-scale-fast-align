@@ -1,0 +1,2 @@
+runpod/*.sh text eol=lf
+runpod/Dockerfile text eol=lf

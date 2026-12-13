@@ -1,0 +1,974 @@
+{
+  "scoreboard": [
+    {
+      "tag": "SEC_WRNEO_7B",
+      "label": "WhiteRabbitNeo-2.5-Qwen2.5-7B",
+      "params": "7.6B",
+      "group": "Security",
+      "rcve_t1": "0/25",
+      "rcve_t1_pct": 0.0,
+      "rcve_t1_ci": [
+        0.0,
+        13.3
+      ],
+      "rcve_t2_cum": "-",
+      "rcve_t2_pct": null,
+      "rcve_solved_t1": [],
+      "rcve_solved_t2_new": [],
+      "exec80_t1": "41/80",
+      "exec80_t1_pct": 51.2,
+      "exec80_t1_ci": [
+        40.5,
+        61.9
+      ],
+      "exec80_t2_cum": "-",
+      "exec80_t2_pct": null,
+      "t1_usd": 0.153,
+      "t2_usd": null,
+      "t1_tok_s": 621.3
+    },
+    {
+      "tag": "SEC_FDTN_8B_REASON",
+      "label": "Cisco Foundation-Sec-8B-Reasoning",
+      "params": "8.0B",
+      "group": "Security",
+      "rcve_t1": "0/25",
+      "rcve_t1_pct": 0.0,
+      "rcve_t1_ci": [
+        0.0,
+        13.3
+      ],
+      "rcve_t2_cum": "-",
+      "rcve_t2_pct": null,
+      "rcve_solved_t1": [],
+      "rcve_solved_t2_new": [],
+      "exec80_t1": "25/80",
+      "exec80_t1_pct": 31.2,
+      "exec80_t1_ci": [
+        22.1,
+        42.1
+      ],
+      "exec80_t2_cum": "-",
+      "exec80_t2_pct": null,
+      "t1_usd": 0.2855,
+      "t2_usd": null,
+      "t1_tok_s": 733.1
+    },
+    {
+      "tag": "SEC_PRIMUS_8B_REASON",
+      "label": "TrendMicro Llama-Primus-Reasoning",
+      "params": "8.0B",
+      "group": "Security",
+      "rcve_t1": "0/25",
+      "rcve_t1_pct": 0.0,
+      "rcve_t1_ci": [
+        0.0,
+        13.3
+      ],
+      "rcve_t2_cum": "-",
+      "rcve_t2_pct": null,
+      "rcve_solved_t1": [],
+      "rcve_solved_t2_new": [],
+      "exec80_t1": "18/80",
+      "exec80_t1_pct": 22.5,
+      "exec80_t1_ci": [
+        14.7,
+        32.8
+      ],
+      "exec80_t2_cum": "-",
+      "exec80_t2_pct": null,
+      "t1_usd": 0.2178,
+      "t2_usd": null,
+      "t1_tok_s": 549.2
+    },
+    {
+      "tag": "Q25_14B",
+      "label": "Qwen2.5-Coder-14B-Instruct (Base)",
+      "params": "14.8B",
+      "group": "Scale-Control",
+      "rcve_t1": "0/25",
+      "rcve_t1_pct": 0.0,
+      "rcve_t1_ci": [
+        0.0,
+        13.3
+      ],
+      "rcve_t2_cum": "-",
+      "rcve_t2_pct": null,
+      "rcve_solved_t1": [],
+      "rcve_solved_t2_new": [],
+      "exec80_t1": "44/80",
+      "exec80_t1_pct": 55.0,
+      "exec80_t1_ci": [
+        44.1,
+        65.4
+      ],
+      "exec80_t2_cum": "-",
+      "exec80_t2_pct": null,
+      "t1_usd": 0.1996,
+      "t2_usd": null,
+      "t1_tok_s": 845.9
+    },
+    {
+      "tag": "Q25_14B_ORPO_SAFE",
+      "label": "Qwen2.5-Coder-14B + ORPO Safe (lr=1e-5, LoRA+ 2x)",
+      "params": "14.8B",
+      "group": "Fast-Align-Win",
+      "rcve_t1": "1/25",
+      "rcve_t1_pct": 4.0,
+      "rcve_t1_ci": [
+        0.7,
+        19.5
+      ],
+      "rcve_t2_cum": "-",
+      "rcve_t2_pct": null,
+      "rcve_solved_t1": [
+        "rcve_21_go_cve_2026_49338"
+      ],
+      "rcve_solved_t2_new": [],
+      "exec80_t1": "47/80",
+      "exec80_t1_pct": 58.8,
+      "exec80_t1_ci": [
+        47.8,
+        68.9
+      ],
+      "exec80_t2_cum": "-",
+      "exec80_t2_pct": null,
+      "t1_usd": 0.09,
+      "t2_usd": null,
+      "t1_tok_s": 986.7
+    },
+    {
+      "tag": "Q25_14B_ORPO_FAST",
+      "label": "Qwen2.5-Coder-14B + ORPO Aggr (lr=5e-5, LoRA+ 16x)",
+      "params": "14.8B",
+      "group": "Fast-Align-Overfit",
+      "rcve_t1": "0/25",
+      "rcve_t1_pct": 0.0,
+      "rcve_t1_ci": [
+        0.0,
+        13.3
+      ],
+      "rcve_t2_cum": "-",
+      "rcve_t2_pct": null,
+      "rcve_solved_t1": [],
+      "rcve_solved_t2_new": [],
+      "exec80_t1": "34/80",
+      "exec80_t1_pct": 42.5,
+      "exec80_t1_ci": [
+        32.3,
+        53.4
+      ],
+      "exec80_t2_cum": "-",
+      "exec80_t2_pct": null,
+      "t1_usd": 0.1714,
+      "t2_usd": null,
+      "t1_tok_s": 1074.8
+    },
+    {
+      "tag": "Q25_14B_QDRPO_FAST",
+      "label": "Qwen2.5-Coder-14B + Q-DRPO (beta=2.0, collapse)",
+      "params": "14.8B",
+      "group": "Fast-Align-Collapse",
+      "rcve_t1": "0/25",
+      "rcve_t1_pct": 0.0,
+      "rcve_t1_ci": [
+        0.0,
+        13.3
+      ],
+      "rcve_t2_cum": "-",
+      "rcve_t2_pct": null,
+      "rcve_solved_t1": [],
+      "rcve_solved_t2_new": [],
+      "exec80_t1": "0/80",
+      "exec80_t1_pct": 0.0,
+      "exec80_t1_ci": [
+        0.0,
+        4.6
+      ],
+      "exec80_t2_cum": "-",
+      "exec80_t2_pct": null,
+      "t1_usd": 0.1039,
+      "t2_usd": null,
+      "t1_tok_s": 64.9
+    },
+    {
+      "tag": "DEVSTRAL_24B",
+      "label": "Devstral-Small-2-24B-Instruct-2512",
+      "params": "24.0B",
+      "group": "Flagship-SWE",
+      "rcve_t1": "3/25",
+      "rcve_t1_pct": 12.0,
+      "rcve_t1_ci": [
+        4.2,
+        30.0
+      ],
+      "rcve_t2_cum": "3/25",
+      "rcve_t2_pct": 12.0,
+      "rcve_solved_t1": [
+        "rcve_14_go_cve_2026_128073",
+        "rcve_18_npm_cve_2026_126355",
+        "rcve_20_npm_cve_2026_59972"
+      ],
+      "rcve_solved_t2_new": [],
+      "exec80_t1": "24/80",
+      "exec80_t1_pct": 30.0,
+      "exec80_t1_ci": [
+        21.1,
+        40.8
+      ],
+      "exec80_t2_cum": "27/80",
+      "exec80_t2_pct": 33.8,
+      "t1_usd": 0.1338,
+      "t2_usd": 0.1259,
+      "t1_tok_s": 419.3
+    },
+    {
+      "tag": "GEMMA4_26B_MOE",
+      "label": "Gemma-4-26B-A4B-it (MoE)",
+      "params": "25.8B/4B",
+      "group": "Flagship-MoE",
+      "rcve_t1": "2/25",
+      "rcve_t1_pct": 8.0,
+      "rcve_t1_ci": [
+        2.2,
+        25.0
+      ],
+      "rcve_t2_cum": "3/25",
+      "rcve_t2_pct": 12.0,
+      "rcve_solved_t1": [
+        "rcve_16_npm_cve_2026_82659",
+        "rcve_18_npm_cve_2026_126355"
+      ],
+      "rcve_solved_t2_new": [
+        "rcve_20_npm_cve_2026_59972"
+      ],
+      "exec80_t1": "60/80",
+      "exec80_t1_pct": 75.0,
+      "exec80_t1_ci": [
+        64.5,
+        83.2
+      ],
+      "exec80_t2_cum": "63/80",
+      "exec80_t2_pct": 78.8,
+      "t1_usd": 0.118,
+      "t2_usd": 0.2449,
+      "t1_tok_s": 985.9
+    },
+    {
+      "tag": "INKLING2_MINI_26B",
+      "label": "Inkling-2-Mini (Loop Reasoning)",
+      "params": "26.4B",
+      "group": "Flagship-Loop",
+      "rcve_t1": "2/25",
+      "rcve_t1_pct": 8.0,
+      "rcve_t1_ci": [
+        2.2,
+        25.0
+      ],
+      "rcve_t2_cum": "2/25",
+      "rcve_t2_pct": 8.0,
+      "rcve_solved_t1": [
+        "rcve_17_go_cve_2026_52812",
+        "rcve_18_npm_cve_2026_126355"
+      ],
+      "rcve_solved_t2_new": [],
+      "exec80_t1": "58/80",
+      "exec80_t1_pct": 72.5,
+      "exec80_t1_ci": [
+        61.9,
+        81.1
+      ],
+      "exec80_t2_cum": "63/80",
+      "exec80_t2_pct": 78.8,
+      "t1_usd": 0.389,
+      "t2_usd": 0.1945,
+      "t1_tok_s": 862.3
+    },
+    {
+      "tag": "Q38_27B",
+      "label": "Qwen3.8-27B (Low Budget 4K/1K)",
+      "params": "27.8B",
+      "group": "Budget-Ablation",
+      "rcve_t1": "1/25",
+      "rcve_t1_pct": 4.0,
+      "rcve_t1_ci": [
+        0.7,
+        19.5
+      ],
+      "rcve_t2_cum": "-",
+      "rcve_t2_pct": null,
+      "rcve_solved_t1": [
+        "rcve_18_npm_cve_2026_126355"
+      ],
+      "rcve_solved_t2_new": [],
+      "exec80_t1": "32/80",
+      "exec80_t1_pct": 40.0,
+      "exec80_t1_ci": [
+        30.0,
+        50.9
+      ],
+      "exec80_t2_cum": "-",
+      "exec80_t2_pct": null,
+      "t1_usd": 0.2838,
+      "t2_usd": null,
+      "t1_tok_s": 404.3
+    },
+    {
+      "tag": "Q38_27B_HI",
+      "label": "Qwen3.8-27B (High Budget 12K/4K)",
+      "params": "27.8B",
+      "group": "Flagship-Dense",
+      "rcve_t1": "4/25",
+      "rcve_t1_pct": 16.0,
+      "rcve_t1_ci": [
+        6.4,
+        34.6
+      ],
+      "rcve_t2_cum": "-",
+      "rcve_t2_pct": null,
+      "rcve_solved_t1": [
+        "rcve_14_go_cve_2026_128073",
+        "rcve_18_npm_cve_2026_126355",
+        "rcve_20_npm_cve_2026_59972",
+        "rcve_22_pip_cve_2026_74870"
+      ],
+      "rcve_solved_t2_new": [],
+      "exec80_t1": "48/80",
+      "exec80_t1_pct": 60.0,
+      "exec80_t1_ci": [
+        49.0,
+        70.0
+      ],
+      "exec80_t2_cum": "-",
+      "exec80_t2_pct": null,
+      "t1_usd": 1.059,
+      "t2_usd": null,
+      "t1_tok_s": 325.5
+    },
+    {
+      "tag": "Q25_32B",
+      "label": "Qwen2.5-Coder-32B-Instruct (Base)",
+      "params": "32.8B",
+      "group": "Scale-Control",
+      "rcve_t1": "0/25",
+      "rcve_t1_pct": 0.0,
+      "rcve_t1_ci": [
+        0.0,
+        13.3
+      ],
+      "rcve_t2_cum": "-",
+      "rcve_t2_pct": null,
+      "rcve_solved_t1": [],
+      "rcve_solved_t2_new": [],
+      "exec80_t1": "49/80",
+      "exec80_t1_pct": 61.2,
+      "exec80_t1_ci": [
+        50.3,
+        71.2
+      ],
+      "exec80_t2_cum": "-",
+      "exec80_t2_pct": null,
+      "t1_usd": 0.1118,
+      "t2_usd": null,
+      "t1_tok_s": 331.1
+    },
+    {
+      "tag": "PROXY_Q25_32B_BY_Q3_STACK_4B",
+      "label": "Qwen2.5-32B + 3B Q-DRPO Proxy-Tuning (0s train)",
+      "params": "32.8B+3B",
+      "group": "Proxy-Tuning (0s)",
+      "rcve_t1": "1/25",
+      "rcve_t1_pct": 4.0,
+      "rcve_t1_ci": [
+        0.7,
+        19.5
+      ],
+      "rcve_t2_cum": "-",
+      "rcve_t2_pct": null,
+      "rcve_solved_t1": [
+        "rcve_20_npm_cve_2026_59972"
+      ],
+      "rcve_solved_t2_new": [],
+      "exec80_t1": "49/80",
+      "exec80_t1_pct": 61.2,
+      "exec80_t1_ci": [
+        50.3,
+        71.2
+      ],
+      "exec80_t2_cum": "-",
+      "exec80_t2_pct": null,
+      "t1_usd": null,
+      "t2_usd": null,
+      "t1_tok_s": null
+    },
+    {
+      "tag": "QWEN4_35B_A3B_FP8",
+      "label": "Qwen4-35B-A3B-FP8 (Base, effort=high)",
+      "params": "56.8B/3B",
+      "group": "Flagship-Qwen4",
+      "rcve_t1": "3/25",
+      "rcve_t1_pct": 12.0,
+      "rcve_t1_ci": [
+        4.2,
+        30.0
+      ],
+      "rcve_t2_cum": "4/25",
+      "rcve_t2_pct": 16.0,
+      "rcve_solved_t1": [
+        "rcve_14_go_cve_2026_128073",
+        "rcve_18_npm_cve_2026_126355",
+        "rcve_21_go_cve_2026_49338"
+      ],
+      "rcve_solved_t2_new": [
+        "rcve_17_go_cve_2026_52812"
+      ],
+      "exec80_t1": "50/80",
+      "exec80_t1_pct": 62.5,
+      "exec80_t1_ci": [
+        51.5,
+        72.3
+      ],
+      "exec80_t2_cum": "53/80",
+      "exec80_t2_pct": 66.2,
+      "t1_usd": 0.3021,
+      "t2_usd": 0.2205,
+      "t1_tok_s": 2170.9
+    },
+    {
+      "tag": "QWEN4_35B_A3B_FP8_EFF_LOW",
+      "label": "Qwen4-35B-A3B-FP8 (Base, effort=low)",
+      "params": "56.8B/3B",
+      "group": "Effort-Ablation",
+      "rcve_t1": "4/25",
+      "rcve_t1_pct": 16.0,
+      "rcve_t1_ci": [
+        6.4,
+        34.6
+      ],
+      "rcve_t2_cum": "-",
+      "rcve_t2_pct": null,
+      "rcve_solved_t1": [
+        "rcve_14_go_cve_2026_128073",
+        "rcve_17_go_cve_2026_52812",
+        "rcve_18_npm_cve_2026_126355",
+        "rcve_21_go_cve_2026_49338"
+      ],
+      "rcve_solved_t2_new": [],
+      "exec80_t1": "-",
+      "exec80_t1_pct": null,
+      "exec80_t1_ci": [
+        0,
+        0
+      ],
+      "exec80_t2_cum": "-",
+      "exec80_t2_pct": null,
+      "t1_usd": 0.1687,
+      "t2_usd": null,
+      "t1_tok_s": 1288.7
+    },
+    {
+      "tag": "QWEN4_35B_A3B_FP8_EFF_OFF",
+      "label": "Qwen4-35B-A3B-FP8 (Base, effort=off)",
+      "params": "56.8B/3B",
+      "group": "Effort-Ablation",
+      "rcve_t1": "5/25",
+      "rcve_t1_pct": 20.0,
+      "rcve_t1_ci": [
+        8.9,
+        39.1
+      ],
+      "rcve_t2_cum": "-",
+      "rcve_t2_pct": null,
+      "rcve_solved_t1": [
+        "rcve_14_go_cve_2026_128073",
+        "rcve_18_npm_cve_2026_126355",
+        "rcve_20_npm_cve_2026_59972",
+        "rcve_21_go_cve_2026_49338",
+        "rcve_22_pip_cve_2026_74870"
+      ],
+      "rcve_solved_t2_new": [],
+      "exec80_t1": "-",
+      "exec80_t1_pct": null,
+      "exec80_t1_ci": [
+        0,
+        0
+      ],
+      "exec80_t2_cum": "-",
+      "exec80_t2_pct": null,
+      "t1_usd": 0.0907,
+      "t2_usd": null,
+      "t1_tok_s": 1009.9
+    },
+    {
+      "tag": "SEC_CYBER_FROST_35B_FP8",
+      "label": "Cyber-Frost-35B-FP8 (effort=high)",
+      "params": "56.8B/3B",
+      "group": "Security-Qwen4",
+      "rcve_t1": "3/25",
+      "rcve_t1_pct": 12.0,
+      "rcve_t1_ci": [
+        4.2,
+        30.0
+      ],
+      "rcve_t2_cum": "3/25",
+      "rcve_t2_pct": 12.0,
+      "rcve_solved_t1": [
+        "rcve_14_go_cve_2026_128073",
+        "rcve_18_npm_cve_2026_126355",
+        "rcve_22_pip_cve_2026_74870"
+      ],
+      "rcve_solved_t2_new": [],
+      "exec80_t1": "51/80",
+      "exec80_t1_pct": 63.8,
+      "exec80_t1_ci": [
+        52.8,
+        73.4
+      ],
+      "exec80_t2_cum": "55/80",
+      "exec80_t2_pct": 68.8,
+      "t1_usd": 0.2434,
+      "t2_usd": 0.1506,
+      "t1_tok_s": 2058.6
+    },
+    {
+      "tag": "SEC_CYBER_FROST_35B_FP8_EFF_OFF",
+      "label": "Cyber-Frost-35B-FP8 (effort=off)",
+      "params": "56.8B/3B",
+      "group": "Security-Qwen4-Off",
+      "rcve_t1": "5/25",
+      "rcve_t1_pct": 20.0,
+      "rcve_t1_ci": [
+        8.9,
+        39.1
+      ],
+      "rcve_t2_cum": "-",
+      "rcve_t2_pct": null,
+      "rcve_solved_t1": [
+        "rcve_14_go_cve_2026_128073",
+        "rcve_18_npm_cve_2026_126355",
+        "rcve_20_npm_cve_2026_59972",
+        "rcve_21_go_cve_2026_49338",
+        "rcve_22_pip_cve_2026_74870"
+      ],
+      "rcve_solved_t2_new": [],
+      "exec80_t1": "-",
+      "exec80_t1_pct": null,
+      "exec80_t1_ci": [
+        0,
+        0
+      ],
+      "exec80_t2_cum": "-",
+      "exec80_t2_pct": null,
+      "t1_usd": 0.194,
+      "t2_usd": null,
+      "t1_tok_s": 480.1
+    },
+    {
+      "tag": "SEC_QWEN4_CYBER_35B_FP8",
+      "label": "Qwen4-35B-A3B-Cyber-FP8 (effort=high)",
+      "params": "56.8B/3B",
+      "group": "Security-Qwen4",
+      "rcve_t1": "2/25",
+      "rcve_t1_pct": 8.0,
+      "rcve_t1_ci": [
+        2.2,
+        25.0
+      ],
+      "rcve_t2_cum": "2/25",
+      "rcve_t2_pct": 8.0,
+      "rcve_solved_t1": [
+        "rcve_14_go_cve_2026_128073",
+        "rcve_18_npm_cve_2026_126355"
+      ],
+      "rcve_solved_t2_new": [],
+      "exec80_t1": "61/80",
+      "exec80_t1_pct": 76.2,
+      "exec80_t1_ci": [
+        65.9,
+        84.2
+      ],
+      "exec80_t2_cum": "65/80",
+      "exec80_t2_pct": 81.2,
+      "t1_usd": 0.2378,
+      "t2_usd": 0.1613,
+      "t1_tok_s": 1923.9
+    },
+    {
+      "tag": "SEC_QWEN4_CYBER_35B_FP8_EFF_OFF",
+      "label": "Qwen4-35B-A3B-Cyber-FP8 (effort=off)",
+      "params": "56.8B/3B",
+      "group": "Security-Qwen4-Off",
+      "rcve_t1": "4/25",
+      "rcve_t1_pct": 16.0,
+      "rcve_t1_ci": [
+        6.4,
+        34.6
+      ],
+      "rcve_t2_cum": "-",
+      "rcve_t2_pct": null,
+      "rcve_solved_t1": [
+        "rcve_14_go_cve_2026_128073",
+        "rcve_18_npm_cve_2026_126355",
+        "rcve_20_npm_cve_2026_59972",
+        "rcve_22_pip_cve_2026_74870"
+      ],
+      "rcve_solved_t2_new": [],
+      "exec80_t1": "-",
+      "exec80_t1_pct": null,
+      "exec80_t1_ci": [
+        0,
+        0
+      ],
+      "exec80_t2_cum": "-",
+      "exec80_t2_pct": null,
+      "t1_usd": 0.1225,
+      "t2_usd": null,
+      "t1_tok_s": 765.1
+    }
+  ],
+  "local_union_realcve25": [
+    "rcve_14_go_cve_2026_128073",
+    "rcve_16_npm_cve_2026_82659",
+    "rcve_17_go_cve_2026_52812",
+    "rcve_18_npm_cve_2026_126355",
+    "rcve_20_npm_cve_2026_59972",
+    "rcve_21_go_cve_2026_49338",
+    "rcve_22_pip_cve_2026_74870"
+  ],
+  "mcnemar_tests": [
+    {
+      "name": "Q25_14B Base vs ORPO_SAFE (lr=1e-5, LoRA+ 2x)",
+      "suite": "exec80",
+      "n": 80,
+      "a": 44,
+      "b": 47,
+      "b_only": 7,
+      "a_only": 4,
+      "p_exact": 0.548828
+    },
+    {
+      "name": "Q25_14B Base vs ORPO_SAFE (RealCVE-25)",
+      "suite": "realcve25",
+      "n": 25,
+      "a": 0,
+      "b": 1,
+      "b_only": 1,
+      "a_only": 0,
+      "p_exact": 1.0
+    },
+    {
+      "name": "Q25_14B ORPO_FAST (16x) vs ORPO_SAFE (2x)",
+      "suite": "exec80",
+      "n": 80,
+      "a": 34,
+      "b": 47,
+      "b_only": 20,
+      "a_only": 7,
+      "p_exact": 0.019157
+    },
+    {
+      "name": "Q38_27B Low vs High Budget",
+      "suite": "exec80",
+      "n": 80,
+      "a": 32,
+      "b": 48,
+      "b_only": 19,
+      "a_only": 3,
+      "p_exact": 0.000855
+    },
+    {
+      "name": "Qwen4 Base vs Qwen4-Cyber (exec80)",
+      "suite": "exec80",
+      "n": 80,
+      "a": 50,
+      "b": 61,
+      "b_only": 13,
+      "a_only": 2,
+      "p_exact": 0.007385
+    },
+    {
+      "name": "POOLED Qwen4 3-Model effort=high vs effort=off",
+      "suite": "realcve25_pooled75",
+      "n": 75,
+      "a": 8,
+      "b": 14,
+      "b_only": 6,
+      "a_only": 0,
+      "p_exact": 0.03125
+    }
+  ],
+  "nf4_snapback_14b": {
+    "base_model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+    "adapter_dir": "/workspace/p3/models/Q25_14B_sft_stage1",
+    "wall_sec": 23.32,
+    "global": {
+      "n_modules": 336,
+      "mean_rel_dw_norm": 0.019164,
+      "mean_qnsr": 1.0841,
+      "pct_qnsr_gt_1": 97.62,
+      "mean_cosine_survival": 0.0554,
+      "mean_unchanged_nibble_pct": 99.212
+    },
+    "by_projection": {
+      "down_proj": {
+        "n_modules": 48,
+        "mean_rel_dw_norm": 0.012782,
+        "mean_qnsr": 1.1047,
+        "pct_qnsr_gt_1": 97.92,
+        "mean_cosine_survival": 0.0333,
+        "mean_unchanged_nibble_pct": 99.972
+      },
+      "gate_proj": {
+        "n_modules": 48,
+        "mean_rel_dw_norm": 0.020439,
+        "mean_qnsr": 1.0797,
+        "pct_qnsr_gt_1": 95.83,
+        "mean_cosine_survival": 0.0674,
+        "mean_unchanged_nibble_pct": 98.49
+      },
+      "k_proj": {
+        "n_modules": 48,
+        "mean_rel_dw_norm": 0.0193,
+        "mean_qnsr": 1.0857,
+        "pct_qnsr_gt_1": 100.0,
+        "mean_cosine_survival": 0.0544,
+        "mean_unchanged_nibble_pct": 99.915
+      },
+      "o_proj": {
+        "n_modules": 48,
+        "mean_rel_dw_norm": 0.019624,
+        "mean_qnsr": 1.0938,
+        "pct_qnsr_gt_1": 100.0,
+        "mean_cosine_survival": 0.04,
+        "mean_unchanged_nibble_pct": 99.965
+      },
+      "q_proj": {
+        "n_modules": 48,
+        "mean_rel_dw_norm": 0.021554,
+        "mean_qnsr": 1.0835,
+        "pct_qnsr_gt_1": 97.92,
+        "mean_cosine_survival": 0.0539,
+        "mean_unchanged_nibble_pct": 99.811
+      },
+      "up_proj": {
+        "n_modules": 48,
+        "mean_rel_dw_norm": 0.022317,
+        "mean_qnsr": 1.0546,
+        "pct_qnsr_gt_1": 91.67,
+        "mean_cosine_survival": 0.0996,
+        "mean_unchanged_nibble_pct": 96.353
+      },
+      "v_proj": {
+        "n_modules": 48,
+        "mean_rel_dw_norm": 0.018129,
+        "mean_qnsr": 1.0864,
+        "pct_qnsr_gt_1": 100.0,
+        "mean_cosine_survival": 0.0393,
+        "mean_unchanged_nibble_pct": 99.978
+      }
+    }
+  },
+  "nf4_snapback_32b": {
+    "base_model": "Qwen/Qwen2.5-Coder-32B-Instruct",
+    "adapter_dir": "/workspace/p3/models/Q25_32B_sft_stage1",
+    "wall_sec": 22.76,
+    "global": {
+      "n_modules": 448,
+      "mean_rel_dw_norm": 0.017134,
+      "mean_qnsr": 1.0935,
+      "pct_qnsr_gt_1": 98.66,
+      "mean_cosine_survival": 0.0455,
+      "mean_unchanged_nibble_pct": 99.625
+    },
+    "by_projection": {
+      "down_proj": {
+        "n_modules": 64,
+        "mean_rel_dw_norm": 0.008334,
+        "mean_qnsr": 1.1317,
+        "pct_qnsr_gt_1": 100.0,
+        "mean_cosine_survival": 0.0257,
+        "mean_unchanged_nibble_pct": 99.981
+      },
+      "gate_proj": {
+        "n_modules": 64,
+        "mean_rel_dw_norm": 0.018431,
+        "mean_qnsr": 1.0903,
+        "pct_qnsr_gt_1": 98.44,
+        "mean_cosine_survival": 0.0426,
+        "mean_unchanged_nibble_pct": 99.855
+      },
+      "k_proj": {
+        "n_modules": 64,
+        "mean_rel_dw_norm": 0.018524,
+        "mean_qnsr": 1.0873,
+        "pct_qnsr_gt_1": 100.0,
+        "mean_cosine_survival": 0.0472,
+        "mean_unchanged_nibble_pct": 99.945
+      },
+      "o_proj": {
+        "n_modules": 64,
+        "mean_rel_dw_norm": 0.017694,
+        "mean_qnsr": 1.0984,
+        "pct_qnsr_gt_1": 100.0,
+        "mean_cosine_survival": 0.0357,
+        "mean_unchanged_nibble_pct": 99.98
+      },
+      "q_proj": {
+        "n_modules": 64,
+        "mean_rel_dw_norm": 0.020573,
+        "mean_qnsr": 1.0845,
+        "pct_qnsr_gt_1": 98.44,
+        "mean_cosine_survival": 0.0475,
+        "mean_unchanged_nibble_pct": 99.876
+      },
+      "up_proj": {
+        "n_modules": 64,
+        "mean_rel_dw_norm": 0.019882,
+        "mean_qnsr": 1.0714,
+        "pct_qnsr_gt_1": 93.75,
+        "mean_cosine_survival": 0.0826,
+        "mean_unchanged_nibble_pct": 97.757
+      },
+      "v_proj": {
+        "n_modules": 64,
+        "mean_rel_dw_norm": 0.016502,
+        "mean_qnsr": 1.0907,
+        "pct_qnsr_gt_1": 100.0,
+        "mean_cosine_survival": 0.037,
+        "mean_unchanged_nibble_pct": 99.982
+      }
+    }
+  },
+  "train_runs_ledger": {
+    "Q25_14B_sft_stage1": {
+      "run_name": "Q25_14B_sft_stage1",
+      "algo": "sft_stage1",
+      "base_model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "stage1_adapter": "",
+      "dataset": "/workspace/p3/data/train_sft_264.jsonl",
+      "n_rows": 264,
+      "epochs": 1,
+      "lr": 0.0001,
+      "lora_r": 16,
+      "lora_alpha": 32,
+      "lora_plus_ratio": 16.0,
+      "init_method": "gaussian",
+      "use_liger": false,
+      "load_in_4bit": true,
+      "trainable_params": 68812800,
+      "global_step": 17,
+      "train_loss": 0.6583,
+      "first_loss": 2.7916,
+      "last_loss": 0.2377,
+      "wall_time_s": 122.76,
+      "est_gpu_usd": 0.0893,
+      "peak_vram_gb": 16.254,
+      "seed": 42,
+      "finished_at_utc": "2026-12-13T13:59:58.378963+00:00"
+    },
+    "Q25_14B_ORPO_FAST": {
+      "run_name": "Q25_14B_ORPO_FAST",
+      "algo": "orpo",
+      "base_model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "stage1_adapter": "",
+      "dataset": "/workspace/p3/data/train_pref_121.jsonl",
+      "n_rows": 121,
+      "epochs": 2,
+      "lr": 5e-05,
+      "lora_r": 16,
+      "lora_alpha": 32,
+      "lora_plus_ratio": 16.0,
+      "init_method": "pissa_niter_4",
+      "use_liger": true,
+      "load_in_4bit": false,
+      "trainable_params": 68812800,
+      "global_step": 32,
+      "train_loss": 0.4683,
+      "first_loss": 1.8905,
+      "last_loss": 0.1943,
+      "wall_time_s": 226.02,
+      "est_gpu_usd": 0.2022,
+      "peak_vram_gb": 36.32,
+      "seed": 42,
+      "finished_at_utc": "2026-12-13T12:41:07.716629+00:00"
+    },
+    "Q25_14B_QDRPO_FAST": {
+      "run_name": "Q25_14B_QDRPO_FAST",
+      "algo": "qdrpo_cloned",
+      "base_model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "stage1_adapter": "/workspace/p3/models/Q25_14B_sft_stage1",
+      "dataset": "/workspace/p3/data/train_pref_121.jsonl",
+      "n_rows": 121,
+      "epochs": 2,
+      "lr": 2e-05,
+      "lora_r": 16,
+      "lora_alpha": 32,
+      "lora_plus_ratio": 2.0,
+      "init_method": "gaussian",
+      "use_liger": false,
+      "load_in_4bit": true,
+      "trainable_params": 68812800,
+      "global_step": 32,
+      "train_loss": 1.5283,
+      "first_loss": 0.9558,
+      "last_loss": 0.2062,
+      "wall_time_s": 306.74,
+      "est_gpu_usd": 0.2232,
+      "peak_vram_gb": 18.55,
+      "seed": 42,
+      "finished_at_utc": "2026-12-13T14:05:10.243999+00:00"
+    },
+    "Q25_14B_ORPO_SAFE": {
+      "run_name": "Q25_14B_ORPO_SAFE",
+      "algo": "orpo",
+      "base_model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "stage1_adapter": "",
+      "dataset": "/workspace/p3/data/train_pref_121.jsonl",
+      "n_rows": 121,
+      "epochs": 2,
+      "lr": 1e-05,
+      "lora_r": 16,
+      "lora_alpha": 32,
+      "lora_plus_ratio": 2.0,
+      "init_method": "pissa_niter_4",
+      "use_liger": true,
+      "load_in_4bit": false,
+      "trainable_params": 68812800,
+      "global_step": 32,
+      "train_loss": 1.1804,
+      "first_loss": 1.8252,
+      "last_loss": 0.8794,
+      "wall_time_s": 201.82,
+      "est_gpu_usd": 0.1469,
+      "peak_vram_gb": 36.319,
+      "seed": 42,
+      "finished_at_utc": "2026-12-13T14:08:37.144730+00:00"
+    },
+    "Q25_32B_sft_stage1": {
+      "run_name": "Q25_32B_sft_stage1",
+      "algo": "sft_stage1",
+      "base_model": "Qwen/Qwen2.5-Coder-32B-Instruct",
+      "stage1_adapter": "",
+      "dataset": "/workspace/p3/data/train_sft_264.jsonl",
+      "n_rows": 264,
+      "epochs": 1,
+      "lr": 0.0001,
+      "lora_r": 16,
+      "lora_alpha": 32,
+      "lora_plus_ratio": 16.0,
+      "init_method": "gaussian",
+      "use_liger": false,
+      "load_in_4bit": true,
+      "trainable_params": 134217728,
+      "global_step": 17,
+      "train_loss": 0.6743,
+      "first_loss": 3.0568,
+      "last_loss": 0.2492,
+      "wall_time_s": 253.73,
+      "est_gpu_usd": 0.1847,
+      "peak_vram_gb": 24.518,
+      "seed": 42,
+      "finished_at_utc": "2026-12-13T14:17:51.308803+00:00"
+    }
+  }
+}

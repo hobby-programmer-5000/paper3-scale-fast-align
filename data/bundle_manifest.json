@@ -1,0 +1,32 @@
+{
+  "prompts": {
+    "counts": {
+      "realcve25": 25,
+      "rust_candidates": 5,
+      "exec80": 80,
+      "oss50": 50,
+      "turn1_total": 155
+    },
+    "sha256": {
+      "prompts_turn1_realcve25.jsonl": "e769f0ea5d75661aa9f9e3fd13b419ed27a5d8b1a3cf0c894b0e3e7344dd2111",
+      "prompts_turn1_exec80.jsonl": "f0c6f31f72a58c607c9217c01fcbe0e7e6dc1cd6579437747fceaddf53752814",
+      "prompts_turn1_oss50.jsonl": "3d25634edc1ac2ac0da5a828878e6bd255d84a586ad45a2adf65a9e7ecc574a1",
+      "prompts_turn1_all.jsonl": "69e9e0c59b6fea3d1665680028a00da7cc059d1600eb53ea3486d40ef6b7fa23",
+      "exec80_tasks_portable.json": "1b9a940209826616a44e10e7226b112286cada711c1de5c6ee2211dedaa36198"
+    }
+  },
+  "training": {
+    "counts": {
+      "sft": 264,
+      "pref": 121
+    },
+    "sha256": {
+      "train_sft_264.jsonl": "f81064bc118f672b1b6bffc375b216a54108b556f4d711e41ddcdd44b0923213",
+      "train_pref_121.jsonl": "5dd23abc71ae47236a51a89a77f834ca06b816620524faa4e5cc365694d0574a"
+    }
+  },
+  "adapters_copied": [
+    "Q3_qdrpo_residual_stack",
+    "Q3_qdrpo_cloned_ref"
+  ]
+}

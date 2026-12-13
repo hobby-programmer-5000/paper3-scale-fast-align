@@ -1,0 +1,39 @@
+TITLE:
+Scaling Laws of Ultra-Fast Alignment, NF4 Snap-Back Erasure, and the Overthinking Paradox in 7B-56.8B Local Open-Weight Security Patching
+
+RESOURCE TYPE:
+Dataset / Software / Publication (Preprint & Complete Archival Bundle)
+
+VERSION:
+v1.0.0
+
+AUTHORS:
+1. hobby-programmer-5000 (Independent Researcher; First & Corresponding Author)
+2. Antigravity (Google DeepMind AI Assistant; Transparent Human-AI Co-Author per CRediT)
+
+LICENSE:
+MIT License (Code & Scripts) / CC-BY-4.0 (Manuscripts, Figures & Results)
+
+KEYWORDS:
+Local LLMs, Open-Weight Security Patching, Qwen4-35B-A3B, Overthinking Paradox, NF4 Snap-Back Erasure, ORPO, LoRA+, PiSSA, Proxy-Tuning, RealCVE-25, Execution-Guided Repair
+
+RELATED IDENTIFIERS:
+- Continues / IsSupplementTo: https://doi.org/10.5281/zenodo.25003081 (Paper 2: Q-DRPO & RealCVE-25 v1.0.0)
+- Concept DOI of Paper 2: https://doi.org/10.5281/zenodo.25003080
+- Continues / IsSupplementTo: https://doi.org/10.5281/zenodo.24920975 (Paper 1: Defensive TDS v4.0.1)
+- Source Code Repository: https://github.com/hobby-programmer-5000/paper3-scale-fast-align
+
+DESCRIPTION (PLAIN-TEXT UNICODE — ZERO HTML TAGS, ZERO RAW $ SIGNS FOR MATHJAX):
+Complete archival bundle for Paper 3 ("Scaling Laws of Ultra-Fast Alignment, NF4 Snap-Back Erasure, and the Overthinking Paradox in 7B-56.8B Local Open-Weight Security Patching"), a standalone large-scale local-model follow-up to Paper 2 (DOI: 10.5281/zenodo.25003081) and Paper 1 (DOI: 10.5281/zenodo.24920975). All 21 experimental conditions (>2,800 deterministic offline verifications across RealCVE-25, exec80, and oss50) were executed via Zero-Idle Burst cloud GPU orchestration (1x A100 80GB and 1x H100 NVL 94GB) with USD 12.24 total verified RunPod spend out of a USD 15.15 prepaid budget.
+
+Key Findings & Artifacts Included:
+1. The Overthinking Paradox (3x2 Symmetric Qwen4-35B-A3B-FP8 Control, Exact McNemar p = 0.03125): Disabling chain-of-thought (reasoning_effort="off") under an identical 12,288-token cap lifted RealCVE-25 Turn-1 accuracy by exactly +8.0 pp (+2/25) on every 56.8B model (Base 12% -> 20%, Cyber-Frost 12% -> 20%, Qwen4-Cyber 8% -> 16%; pooled 8/75 -> 14/75, +6/-0, p = 0.03125) while cutting inference cost by ~70% (USD 0.30 -> USD 0.09). Conversely, expanding Qwen3.8-27B output limits (4K/1K -> 12K/4K) lifted exec80 by +20.0 pp (40.0% -> 60.0%, p = 0.00086) and RealCVE-25 4x (4.0% -> 16.0%).
+2. Synthetic-vs.-Real Double Dissociation Across Security Fine-Tunes: Enterprise/community 7B-8B security models (Cisco Foundation-Sec-8B-Reasoning, Trend Micro Llama-Primus-Reasoning, WhiteRabbitNeo-7B) scored 0/25 (0.0%) on RealCVE-25. At 56.8B scale, Qwen4-35B-A3B-Cyber-FP8 significantly lifted synthetic exec80 over Base (62.5% -> 76.3%, p = 0.00739; Turn-2 EGR-2 local record 81.3%, 65/80) yet failed to surpass Base on RealCVE-25 under either effort=high (8% vs. 12%) or effort=off (16% vs. 20%). Across all 21 local runs, the local union solved 7/25 (28.0%) real 2026 CVEs across Go, npm, and pip.
+3. Monotonic Scaling Law of NF4 Snap-Back Erasure (3B -> 14B -> 32B): Auditing 336 Linear4bit modules at 14B (48 layers) and 448 modules at 32B (64 layers) confirms monotonic worsening as hidden dimension grows: relative update norm shrinks (0.01916 -> 0.01713), mean QNSR rises (1.0733x at 3B -> 1.0841x at 14B -> 1.0935x at 32B), modules exceeding QNSR 1.0 climb (97.22% -> 97.62% -> 98.66%; 100% on down/k/o/v_proj at 32B), cosine survival drops (0.0554 -> 0.0455), and unchanged 4-bit nibbles reach 99.625% (99.98% on down/o/v_proj).
+4. 3.36-Minute (USD 0.15) 1-Stage BF16 Alignment & 0-Second 3B->32B Proxy-Tuning: Pure BF16 1-stage ORPO + PiSSA + conservative LoRA+ (2x, lr=1e-5, beta=0.1) + Liger Kernel aligned Qwen2.5-Coder-14B in 201.8s (USD 0.147, 53x faster than consumer 3B Q-DRPO) with zero Stage-1 SFT and zero reference model, improving exec80 (55.0% -> 58.8%) and breaking RealCVE-25 (0/25 -> 1/25), while significantly outperforming aggressive LoRA+ 16x ORPO (42.5%, p = 0.01916) and 4-bit Q-DRPO beta=2.0 (0/80 EOS collapse). Zero-training 3B->32B Proxy-Tuning broke 32B's 0/25 RealCVE-25 cliff (0/25 -> 1/25) at exact 0.0 pp exec80 alignment tax (49/80 -> 49/80).
+
+BUNDLE CONTENTS:
+- paper3_manuscript_en.pdf: Camera-ready English paper with 4 embedded 300-DPI figures
+- paper3_executive_summary_ko.pdf: Parallel Korean executive summary PDF
+- paper3_code_data_results_v1.0.0.zip: Complete reproducible codebase, prompt/EGR-2 bundles, master JSON stats, 14B & 32B NF4 Snap-Back audits, training ledger, 300-DPI figures, BibTeX, and unit tests
+- SHA256SUMS_ZENODO.txt: UTF-8 (no BOM) SHA-256 verification checksums for all archival files

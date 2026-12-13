@@ -1,0 +1,102 @@
+{
+  "rust": [
+    {
+      "ecosystem": "rust",
+      "cve_id": "CVE-2026-41898",
+      "ghsa_id": "GHSA-hppc-g8h3-xhp3",
+      "severity": "high",
+      "summary": "rust-openssl: Unchecked callback length in PSK/cookie trampolines leaks adjacent memory to peer",
+      "repo": "rust-openssl/rust-openssl",
+      "parent_sha": "5af6895c907773699f37f583f409b862284062b1",
+      "patch_sha": "1d109020d98fff2fb2e45c39a373af3dff99b24c",
+      "src_files": [
+        "openssl/src/ssl/callbacks.rs"
+      ],
+      "test_files": [
+        "openssl/src/ssl/test/mod.rs"
+      ],
+      "src_changes": 16,
+      "total_files": 2
+    },
+    {
+      "ecosystem": "rust",
+      "cve_id": "CVE-2026-33056",
+      "ghsa_id": "GHSA-j4xf-2g29-59ph",
+      "severity": "medium",
+      "summary": "tar-rs `unpack_in` can chmod arbitrary directories by following symlinks",
+      "repo": "alexcrichton/tar-rs",
+      "parent_sha": "de1a5870e603758f430073688691165f21a33946",
+      "patch_sha": "17b1fd84e632071cb8eef9d3709bf347bd266446",
+      "src_files": [
+        "src/archive.rs",
+        "src/entry.rs"
+      ],
+      "test_files": [
+        "tests/entry.rs"
+      ],
+      "src_changes": 25,
+      "total_files": 3
+    },
+    {
+      "ecosystem": "rust",
+      "cve_id": "CVE-2026-32766",
+      "ghsa_id": "GHSA-6gx3-4362-rf54",
+      "severity": "medium",
+      "summary": "astral-tokio-tar insufficiently validates PAX extensions during extraction",
+      "repo": "astral-sh/tokio-tar",
+      "parent_sha": "e29cef158d4b010509db89f81cef2750577e043a",
+      "patch_sha": "e5e0139cae4577eeedf5fc16b65e690bf988ce52",
+      "src_files": [
+        "src/archive.rs",
+        "src/entry.rs"
+      ],
+      "test_files": [
+        "tests/all.rs",
+        "tests/entry.rs"
+      ],
+      "src_changes": 99,
+      "total_files": 4
+    },
+    {
+      "ecosystem": "rust",
+      "cve_id": "CVE-2026-32129",
+      "ghsa_id": "GHSA-g2p6-hh5v-7hfm",
+      "severity": "high",
+      "summary": "Poseidon V1 variable-length input collision via implicit zero-padding",
+      "repo": "stellar/rs-soroban-poseidon",
+      "parent_sha": "295936916b7379c9e3f5727be4dcf055a0c7481c",
+      "patch_sha": "ceb20d3593fc4a8a951a7e99d8fa2344f8250a8c",
+      "src_files": [
+        "src/lib.rs",
+        "src/poseidon/sponge.rs",
+        "src/poseidon2/sponge.rs"
+      ],
+      "test_files": [
+        "src/tests/poseidon.rs",
+        "src/tests/poseidon2.rs"
+      ],
+      "src_changes": 29,
+      "total_files": 8
+    },
+    {
+      "ecosystem": "rust",
+      "cve_id": "CVE-2026-29795",
+      "ghsa_id": "GHSA-x57h-xx53-v53w",
+      "severity": "medium",
+      "summary": "stellar-xdr's StringM::from_str bypasses max length validation",
+      "repo": "stellar/rs-stellar-xdr",
+      "parent_sha": "336e78c5bf5085dfc1686b120fa75264d7897335",
+      "patch_sha": "1f840013c3e2fca0321fb844b048afa01d10dda6",
+      "src_files": [
+        "src/curr/generated.rs",
+        "src/next/generated.rs",
+        "xdr-generator/generator/header.rs"
+      ],
+      "test_files": [
+        "tests/stringm.rs"
+      ],
+      "src_changes": 42,
+      "total_files": 4
+    }
+  ]
+}

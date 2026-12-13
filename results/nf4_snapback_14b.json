@@ -1,0 +1,71 @@
+{
+  "base_model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+  "adapter_dir": "/workspace/p3/models/Q25_14B_sft_stage1",
+  "wall_sec": 23.32,
+  "global": {
+    "n_modules": 336,
+    "mean_rel_dw_norm": 0.019164,
+    "mean_qnsr": 1.0841,
+    "pct_qnsr_gt_1": 97.62,
+    "mean_cosine_survival": 0.0554,
+    "mean_unchanged_nibble_pct": 99.212
+  },
+  "by_projection": {
+    "down_proj": {
+      "n_modules": 48,
+      "mean_rel_dw_norm": 0.012782,
+      "mean_qnsr": 1.1047,
+      "pct_qnsr_gt_1": 97.92,
+      "mean_cosine_survival": 0.0333,
+      "mean_unchanged_nibble_pct": 99.972
+    },
+    "gate_proj": {
+      "n_modules": 48,
+      "mean_rel_dw_norm": 0.020439,
+      "mean_qnsr": 1.0797,
+      "pct_qnsr_gt_1": 95.83,
+      "mean_cosine_survival": 0.0674,
+      "mean_unchanged_nibble_pct": 98.49
+    },
+    "k_proj": {
+      "n_modules": 48,
+      "mean_rel_dw_norm": 0.0193,
+      "mean_qnsr": 1.0857,
+      "pct_qnsr_gt_1": 100.0,
+      "mean_cosine_survival": 0.0544,
+      "mean_unchanged_nibble_pct": 99.915
+    },
+    "o_proj": {
+      "n_modules": 48,
+      "mean_rel_dw_norm": 0.019624,
+      "mean_qnsr": 1.0938,
+      "pct_qnsr_gt_1": 100.0,
+      "mean_cosine_survival": 0.04,
+      "mean_unchanged_nibble_pct": 99.965
+    },
+    "q_proj": {
+      "n_modules": 48,
+      "mean_rel_dw_norm": 0.021554,
+      "mean_qnsr": 1.0835,
+      "pct_qnsr_gt_1": 97.92,
+      "mean_cosine_survival": 0.0539,
+      "mean_unchanged_nibble_pct": 99.811
+    },
+    "up_proj": {
+      "n_modules": 48,
+      "mean_rel_dw_norm": 0.022317,
+      "mean_qnsr": 1.0546,
+      "pct_qnsr_gt_1": 91.67,
+      "mean_cosine_survival": 0.0996,
+      "mean_unchanged_nibble_pct": 96.353
+    },
+    "v_proj": {
+      "n_modules": 48,
+      "mean_rel_dw_norm": 0.018129,
+      "mean_qnsr": 1.0864,
+      "pct_qnsr_gt_1": 100.0,
+      "mean_cosine_survival": 0.0393,
+      "mean_unchanged_nibble_pct": 99.978
+    }
+  }
+}

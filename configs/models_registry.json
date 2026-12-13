@@ -1,0 +1,348 @@
+{
+  "paper": "Paper 3: Scaling Laws of Zero-Merge/Single-Stage Fast Alignment and Local Security Patching (14B-125B)",
+  "verified_date": "2026-12-13",
+  "tier_h100_14b_35b": [
+    {
+      "tag": "Q25_14B",
+      "model_id": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "params_b": 14.77,
+      "arch": "dense",
+      "dtype": "bfloat16",
+      "quantization": null,
+      "max_model_len": 16384,
+      "gpu_memory_utilization": 0.90,
+      "role": "Paper 2 lineage scale-up (3B->7B->14B)"
+    },
+    {
+      "tag": "Q25_32B",
+      "model_id": "Qwen/Qwen2.5-Coder-32B-Instruct",
+      "params_b": 32.76,
+      "arch": "dense",
+      "dtype": "bfloat16",
+      "quantization": null,
+      "max_model_len": 16384,
+      "gpu_memory_utilization": 0.92,
+      "role": "Paper 2 lineage ceiling & Proxy-Tuning base"
+    },
+    {
+      "tag": "DEVSTRAL_24B",
+      "model_id": "mistralai/Devstral-Small-2-24B-Instruct-2512",
+      "params_b": 24.01,
+      "arch": "dense",
+      "dtype": "bfloat16",
+      "quantization": null,
+      "max_model_len": 16384,
+      "gpu_memory_utilization": 0.90,
+      "role": "SWE multi-file specialist (24B dense)"
+    },
+    {
+      "tag": "GEMMA4_26B_MOE",
+      "model_id": "google/gemma-4-26B-A4B-it",
+      "params_b": 25.81,
+      "active_b": 4.0,
+      "arch": "moe",
+      "dtype": "bfloat16",
+      "quantization": null,
+      "max_model_len": 16384,
+      "gpu_memory_utilization": 0.90,
+      "role": "Paper 2 cloud anchor (24% minimal) local parity"
+    },
+    {
+      "tag": "GEMMA4_31B",
+      "model_id": "google/gemma-4-31B-it",
+      "params_b": 31.27,
+      "arch": "dense",
+      "dtype": "bfloat16",
+      "quantization": null,
+      "max_model_len": 16384,
+      "gpu_memory_utilization": 0.92,
+      "role": "Gemma 4 dense vs MoE 1:1 structural control"
+    },
+    {
+      "tag": "Q3_CODER_30B_A3B",
+      "model_id": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
+      "params_b": 30.53,
+      "active_b": 3.0,
+      "arch": "moe",
+      "dtype": "bfloat16",
+      "quantization": null,
+      "max_model_len": 16384,
+      "gpu_memory_utilization": 0.90,
+      "role": "Coding-specialized sparse MoE (3B active)"
+    },
+    {
+      "tag": "Q36_35B_A3B",
+      "model_id": "Qwen/Qwen3.6-35B-A3B",
+      "params_b": 35.95,
+      "active_b": 3.0,
+      "arch": "moe",
+      "dtype": "bfloat16",
+      "quantization": null,
+      "max_model_len": 16384,
+      "gpu_memory_utilization": 0.92,
+      "role": "2026 Qwen3.6 high-speed local MoE"
+    },
+    {
+      "tag": "Q38_27B",
+      "model_id": "Qwen/Qwen3.8-27B",
+      "params_b": 27.78,
+      "arch": "dense",
+      "dtype": "bfloat16",
+      "quantization": null,
+      "max_model_len": 16384,
+      "gpu_memory_utilization": 0.90,
+      "role": "2026 flagship prosumer dense model"
+    }
+  ],
+  "tier_h200_80b_125b": [
+    {
+      "tag": "Q3_CODER_NEXT_80B",
+      "model_id": "Qwen/Qwen3-Coder-Next-FP8",
+      "params_b": 79.67,
+      "arch": "moe",
+      "dtype": "auto",
+      "quantization": "fp8",
+      "max_model_len": 16384,
+      "gpu_memory_utilization": 0.92,
+      "role": "2026 80B MoE coding flagship (FP8 fits 1x H100/H200)"
+    },
+    {
+      "tag": "GPT_OSS_120B",
+      "model_id": "openai/gpt-oss-120b",
+      "params_b": 116.83,
+      "arch": "moe",
+      "dtype": "auto",
+      "quantization": null,
+      "max_model_len": 16384,
+      "gpu_memory_utilization": 0.92,
+      "role": "OpenAI open-weight 120B MoE (Apache-2.0)"
+    },
+    {
+      "tag": "DEVSTRAL2_123B",
+      "model_id": "mistralai/Devstral-2-123B-Instruct-2512",
+      "params_b": 125.03,
+      "arch": "dense",
+      "dtype": "auto",
+      "quantization": "fp8",
+      "max_model_len": 16384,
+      "gpu_memory_utilization": 0.92,
+      "role": "123B dense SWE agent specialist (1x H200 FP8)"
+    }
+  ],
+  "proxy_tuning_experiments": [
+    {
+      "tag": "PROXY_Q25_32B_BY_Q3_STACK",
+      "large_model": "Qwen/Qwen2.5-Coder-32B-Instruct",
+      "small_base_model": "Qwen/Qwen2.5-Coder-3B-Instruct",
+      "small_tuned_adapter": "adapters/Q3_qdrpo_residual_stack",
+      "alpha": 1.0,
+      "role": "Zero-training 32B alignment steered by Paper 2 3B Q-DRPO Residual-Stack"
+    },
+    {
+      "tag": "PROXY_Q25_32B_BY_Q3_CLONED",
+      "large_model": "Qwen/Qwen2.5-Coder-32B-Instruct",
+      "small_base_model": "Qwen/Qwen2.5-Coder-3B-Instruct",
+      "small_tuned_adapter": "adapters/Q3_qdrpo_cloned_ref",
+      "alpha": 1.0,
+      "role": "Zero-training 32B alignment steered by Paper 2 3B Q-DRPO Cloned-Ref"
+    }
+  ],
+  "fast_align_targets": [
+    {
+      "tag": "Q25_14B",
+      "model_id": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "lora_r": 16,
+      "lora_alpha": 32,
+      "lora_plus_ratio": 16.0
+    },
+    {
+      "tag": "Q38_27B",
+      "model_id": "Qwen/Qwen3.8-27B",
+      "lora_r": 16,
+      "lora_alpha": 32,
+      "lora_plus_ratio": 16.0
+    },
+    {
+      "tag": "Q25_32B",
+      "model_id": "Qwen/Qwen2.5-Coder-32B-Instruct",
+      "lora_r": 16,
+      "lora_alpha": 32,
+      "lora_plus_ratio": 16.0
+    }
+  ],
+  "tier_run2_a100_1x": [
+    {
+      "tag": "SEC_FDTN_8B_REASON",
+      "model_id": "fdtn-ai/Foundation-Sec-8B-Reasoning",
+      "params_b": 8.03,
+      "arch": "dense",
+      "dtype": "bfloat16",
+      "quantization": null,
+      "max_model_len": 24576,
+      "gpu_memory_utilization": 0.90,
+      "role": "Cisco Foundation AI official RLVR cybersecurity reasoning (8B)"
+    },
+    {
+      "tag": "SEC_PRIMUS_8B_REASON",
+      "model_id": "trendmicro-ailab/Llama-Primus-Reasoning",
+      "params_b": 8.03,
+      "arch": "dense",
+      "dtype": "bfloat16",
+      "quantization": null,
+      "max_model_len": 24576,
+      "gpu_memory_utilization": 0.90,
+      "role": "Trend Micro official cybersecurity reasoning distillation (8B)"
+    },
+    {
+      "tag": "SEC_WRNEO_7B",
+      "model_id": "WhiteRabbitNeo/WhiteRabbitNeo-2.5-Qwen-2.5-Coder-7B",
+      "params_b": 7.62,
+      "arch": "dense",
+      "dtype": "bfloat16",
+      "quantization": null,
+      "max_model_len": 24576,
+      "gpu_memory_utilization": 0.90,
+      "role": "Popular community cybersecurity code fine-tune (Qwen2.5-Coder 7B)"
+    },
+    {
+      "tag": "Q38_27B_HI",
+      "model_id": "Qwen/Qwen3.8-27B",
+      "params_b": 27.78,
+      "arch": "dense",
+      "dtype": "bfloat16",
+      "quantization": null,
+      "max_model_len": 24576,
+      "gpu_memory_utilization": 0.92,
+      "role": "r/LocalLLaMA Dec 2026 #1 dense coding model (high thinking budget)"
+    },
+    {
+      "tag": "INKLING2_MINI_26B",
+      "model_id": "thinkingmachines/Inkling-2-Mini",
+      "params_b": 26.39,
+      "arch": "loop",
+      "dtype": "bfloat16",
+      "quantization": null,
+      "max_model_len": 24576,
+      "gpu_memory_utilization": 0.90,
+      "role": "Nov 2026 loop-reasoning open-weight model (26B)"
+    },
+    {
+      "tag": "GEMMA4_26B_MOE",
+      "model_id": "google/gemma-4-26B-A4B-it",
+      "params_b": 25.81,
+      "active_b": 4.0,
+      "arch": "moe",
+      "dtype": "bfloat16",
+      "quantization": null,
+      "max_model_len": 24576,
+      "gpu_memory_utilization": 0.90,
+      "role": "Google Gemma 4 MoE (Paper 2 cloud anchor local high-budget)"
+    },
+    {
+      "tag": "GEMMA4_31B",
+      "model_id": "google/gemma-4-31B-it",
+      "params_b": 31.27,
+      "arch": "dense",
+      "dtype": "bfloat16",
+      "quantization": null,
+      "max_model_len": 24576,
+      "gpu_memory_utilization": 0.92,
+      "role": "Google Gemma 4 Dense (31B)"
+    }
+  ],
+  "tier_run2_qwen4_2x": [
+    {
+      "tag": "QWEN4_35B_A3B",
+      "model_id": "Qwen/Qwen4-35B-A3B",
+      "params_b": 56.82,
+      "active_b": 3.0,
+      "arch": "moe_ngram",
+      "dtype": "bfloat16",
+      "quantization": null,
+      "max_model_len": 24576,
+      "gpu_memory_utilization": 0.90,
+      "role": "Dec 2026 HF #1 trending open-weight base (35B MoE + 20B N-gram + 2B MTP)"
+    },
+    {
+      "tag": "SEC_CYBER_FROST_35B",
+      "model_id": "Blackfrost-AI/Cyber-Frost-35B",
+      "params_b": 56.82,
+      "active_b": 3.0,
+      "arch": "moe_ngram",
+      "dtype": "bfloat16",
+      "quantization": null,
+      "max_model_len": 24576,
+      "gpu_memory_utilization": 0.90,
+      "role": "Dec 2026 top security fine-tune over Qwen4-35B-A3B"
+    },
+    {
+      "tag": "SEC_QWEN4_CYBER_35B",
+      "model_id": "sergiogmn/Qwen4-35B-A3B-Cyber",
+      "params_b": 56.82,
+      "active_b": 3.0,
+      "arch": "moe_ngram",
+      "dtype": "bfloat16",
+      "quantization": null,
+      "max_model_len": 24576,
+      "gpu_memory_utilization": 0.90,
+      "language_model_only": true,
+      "use_token_ids": true,
+      "role": "Dec 2026 viral (680K GGUF DL) security fine-tune over Qwen4-35B-A3B"
+    }
+  ],
+  "tier_run2b_qwen4_h100": [
+    {
+      "tag": "QWEN4_35B_A3B_FP8",
+      "model_id": "Qwen/Qwen4-35B-A3B-FP8",
+      "params_b": 56.82,
+      "active_b": 3.0,
+      "arch": "moe_ngram",
+      "dtype": "auto",
+      "quantization": null,
+      "max_model_len": 24576,
+      "gpu_memory_utilization": 0.90,
+      "language_model_only": true,
+      "use_token_ids": true,
+      "role": "Dec 2026 HF #1 trending base (FP8: 39.7GB GPU + 20.5GB Host RAM N-gram)"
+    },
+    {
+      "tag": "SEC_CYBER_FROST_35B_FP8",
+      "model_id": "Blackfrost-AI/Cyber-Frost-35B-FP8",
+      "params_b": 56.82,
+      "active_b": 3.0,
+      "arch": "moe_ngram",
+      "dtype": "auto",
+      "quantization": null,
+      "max_model_len": 24576,
+      "gpu_memory_utilization": 0.90,
+      "language_model_only": true,
+      "use_token_ids": true,
+      "role": "Dec 2026 Blackfrost-AI security fine-tune over Qwen4-35B-A3B (FP8)"
+    },
+    {
+      "tag": "SEC_QWEN4_CYBER_35B_FP8",
+      "model_id": "sergiogmn/Qwen4-35B-A3B-Cyber-FP8",
+      "params_b": 56.82,
+      "active_b": 3.0,
+      "arch": "moe_ngram",
+      "dtype": "auto",
+      "quantization": null,
+      "max_model_len": 24576,
+      "gpu_memory_utilization": 0.90,
+      "language_model_only": true,
+      "use_token_ids": true,
+      "role": "Dec 2026 viral (680K GGUF DL) security fine-tune over Qwen4-35B-A3B (FP8)"
+    },
+    {
+      "tag": "GEMMA4_31B",
+      "model_id": "google/gemma-4-31B-it",
+      "params_b": 31.27,
+      "arch": "dense",
+      "dtype": "bfloat16",
+      "quantization": null,
+      "max_model_len": 24576,
+      "gpu_memory_utilization": 0.92,
+      "role": "Google Gemma 4 Dense (31B) structural control vs Gemma 4 MoE 26B on 94GB H100 NVL"
+    }
+  ]
+}

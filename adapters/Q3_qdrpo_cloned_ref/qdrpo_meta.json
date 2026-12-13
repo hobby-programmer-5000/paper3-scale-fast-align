@@ -1,0 +1,10 @@
+{
+  "method": "cloned_ref",
+  "base_model": "Qwen/Qwen2.5-Coder-3B-Instruct",
+  "stage1_adapter": "Q3_qwen3b_sft",
+  "seed": 42,
+  "beta": 2.0,
+  "loss_mode": "sigmoid_norm",
+  "sft_weight": 0.2,
+  "qlora_4bit": true
+}
