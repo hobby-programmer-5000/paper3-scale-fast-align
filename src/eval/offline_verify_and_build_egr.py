@@ -141,6 +141,11 @@ def apply_search_replace_to_dir(repo_dir: Path, src_files: list[str], model_outp
     return False, "; ".join(errors) or "Patch apply failed."
 
 
+def _scrubbed_env() -> dict[str, str]:
+    """Parent environment without credential-like variables, for children that run model-written or third-party code."""
+    return {k: v for k, v in os.environ.items() if not re.search(r"(KEY|TOKEN|SECRET|PASSWORD|PASSWD|CREDENTIAL)", k, re.I)}
+
+
 def _run_subprocess(cmd: list[str], cwd: Path, env: dict[str, str], timeout: int = 90) -> tuple[int, str]:
     try:
         p = subprocess.run(
@@ -165,7 +170,7 @@ def verify_exec80_candidate(task: dict[str, Any], raw_output: str, timeout: int 
     """Run an isolated native compiler + test check for one exec80 candidate."""
     code = extract_code_block(raw_output)
     lang = task["lang"]
-    env = os.environ.copy()
+    env = _scrubbed_env()
     env["CI"] = "true"
 
     with tempfile.TemporaryDirectory(prefix="p3_exec80_", ignore_cleanup_errors=True) as tmp:
@@ -242,7 +247,7 @@ def verify_realcve_candidate(task: dict[str, Any], snapshot_root: Path, raw_outp
                         cmd[0] = str(cand_exe)
                         break
 
-        env = os.environ.copy()
+        env = _scrubbed_env()
         snap_rel_norm = str(task.get("snapshot_dir", "")).replace("\\", "/").rstrip("/")
         for k, v in (task.get("extra_env") or {}).items():
             if k.upper() == "PYTHONPATH" and isinstance(v, str):

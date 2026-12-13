@@ -13,13 +13,15 @@ from __future__ import annotations
 
 import argparse
 import hashlib
-import os
 import subprocess
 import tarfile
 import time
 from pathlib import Path
 
 P3_DIR = Path(__file__).resolve().parents[1]
+# Host keys seen in this run (results/raw/ is gitignored). main() clears it at start: Pods are
+# short-lived and RunPod reuses addresses, so the key is pinned for one run, not across runs.
+KNOWN_HOSTS = P3_DIR / "results/raw/runpod_known_hosts"
 
 
 def sha256_file(path: Path) -> str:
@@ -31,9 +33,11 @@ def sha256_file(path: Path) -> str:
 
 
 def _ssh_base_args(host: str, port: int, key: str) -> list[str]:
+    # accept-new: trust the Pod's key on first contact, then refuse a different key (man-in-the-middle).
+    KNOWN_HOSTS.parent.mkdir(parents=True, exist_ok=True)
     args = [
-        "-o", "StrictHostKeyChecking=no",
-        "-o", f"UserKnownHostsFile={os.devnull}",
+        "-o", "StrictHostKeyChecking=accept-new",
+        "-o", f'UserKnownHostsFile="{KNOWN_HOSTS.as_posix()}"',
         "-o", "ServerAliveInterval=30",
         "-o", "ConnectTimeout=15",
     ]
@@ -140,14 +144,19 @@ def harvest_and_terminate(
     verified = False
     if rc1 == 0 and local_tar.exists():
         actual_sha = sha256_file(local_tar)
-        expected_sha = local_sha.read_text(encoding="utf-8").strip().split()[0] if rc2 == 0 and local_sha.exists() else ""
-        if not expected_sha or actual_sha == expected_sha:
-            verified = True
+        expected_sha = (local_sha.read_text(encoding="utf-8").split() or [""])[0] if rc2 == 0 and local_sha.exists() else ""
+        if expected_sha and actual_sha == expected_sha:
             print(f"[sleep-watcher] SHA-256 VERIFIED ({actual_sha[:16]}...). Extracting into {P3_DIR}...", flush=True)
-            with tarfile.open(local_tar, "r:gz") as tf:
-                tf.extractall(path=P3_DIR)
+            try:
+                # filter="data" refuses members that would land outside P3_DIR (../, absolute paths, links).
+                with tarfile.open(local_tar, "r:gz") as tf:
+                    tf.extractall(path=P3_DIR, filter="data")
+                verified = True
+            except Exception as exc:
+                # Keep going so the Pod is still terminated below; the bundle stays at local_tar.
+                print(f"[sleep-watcher] Harvest bundle REJECTED, extraction stopped: {exc!r}", flush=True)
         else:
-            print(f"[sleep-watcher] SHA-256 MISMATCH! expected={expected_sha} actual={actual_sha}", flush=True)
+            print(f"[sleep-watcher] SHA-256 MISMATCH or checksum missing! expected={expected_sha or '(none)'} actual={actual_sha}. Bundle kept at {local_tar}, not extracted.", flush=True)
 
     # Signal verification and PERMANENTLY TERMINATE Pod
     term_cmd = (
@@ -175,6 +184,8 @@ def main() -> None:
     ap.add_argument("--hard-timeout-min", type=int, default=90, help="Hard failsafe timeout in minutes")
     ap.add_argument("--poll-sec", type=int, default=30)
     args = ap.parse_args()
+
+    KNOWN_HOSTS.unlink(missing_ok=True)
 
     if args.launch_cmd:
         launch_remote_burst(args.ssh_host, args.ssh_port, args.ssh_key, args.launch_cmd, pod_id=args.pod_id)
